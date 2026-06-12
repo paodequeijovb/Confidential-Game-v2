@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confidential Game</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TELA 1 -->
+
+<section id="login-screen">
+
+    <div class="stars"></div>
+
+    <div class="login-box">
+
+        <h1>Whole of the Dreams</h1>
+
+        <p class="subtitle">
+            Apenas para TESTERS do minigame
+        </p>
+
+    
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Seu nome..."
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Senha..."
+        >
+
+        <button onclick="createAccount()">
+            Criar Conta
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+</section>
+
+<!-- TELA 2 -->
+
+<section id="game-screen" class="hidden">
+
+    <div class="game-container">
+
+        <h1>CLICK TO START</h1>
+
+        <button id="redButton" onclick="startGame()">
+            ●
+        </button>
+
+    </div>
+
+</section>
+
+<!-- CARREGAMENTO -->
+
+<section id="loading-screen" class="hidden">
+
+    <div class="loading-container">
+
+        <h1 id="loadingText">
+            Carregando minigame...
+        </h1>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SURPRESA -->
+
+<section id="surprise-screen" class="hidden">
+
+    <div class="hero">
+
+        <h1>
+            Surpresa, meu amorrrr ❤️
+        </h1>
+
+        <p>
+            Aqui estão fotos, videos e textinhos que eu progamei com muito amor <3
+        </p>
+
+    </div>
+
+    <!-- CONTADOR -->
+
+    <section class="card">
+        <h2>Quantos dias ja se passaram princesa?</h2>
+
+        <div id="daysCounter"></div>
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="card">
+
+        <h2>📸 Suas Fotos/Prints Favoritas :)</h2>
+
+        <div class="gallery">
+
+            <img src="fotos/foto1.jpg">
+
+            <img src="fotos/foto2.jpg">
+
+            <img src="fotos/foto3.jpg">
+
+        </div>
+
+    </section>
+
+    <!-- VIDEOS -->
+
+    <section class="card">
+
+        <h2>🎥 Meu video favorito, hihihi</h2>
+
+        <video controls>
+            <source src="videos/video1.mp4">
+        </video>
+
+    </section>
+
+    <!-- CARTA -->
+
+<section class="card"><h2>💌 Uma Cartinha Para Você</h2>
+
+<div class="letter-container">
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+    </div>
+
+    <div id="letterPaper" class="letter-paper hidden">
+
+       Para: Clara Vitória ❤️
+
+        <br><br>
+
+            Feliz dia dos namorados, meu amooorrrrr, eu sei que fazer tudo isso
+        não chega aos pés de um presente, mas eu tô fazendo isso com  todo carrinho do mundo
+        só pra vc mb, mas eu quero que aceite com muito carinho, eu espero muito
+        que vc goste do meu presente, eu fico feliz com tudo oq fizemos juntos 
+        ou oq nós vamos fazer ainda, hj é um dia muito especial e eu queria te dar
+        algo especial e eu fiz tudo isso pra vc, são nossas memorias, memorias
+        em jogos, call, momentos divertidos, engraçados, romanticos e etc.
+
+        <br><br>
+
+             Mas eu quero que vc saiba que eu nunca vou desistir de vc, eu sempre estarei aqui
+        apoiando vc, sempre ao seu lado, nos divertindo e sendo felizes juntos, eu nunca
+        vou desistir de vc, até por que quem ama de verdade não desiste cedo.
+
+        <br><br>
+
+            Eu sempre quero contar com vc nós momentos dificeis, em discuções, em decisões,
+        vc sempre será a pessoa com quem eu vou contar tudo, que eu sempre vou falar "essa
+        e a pessoa que eu mais amo esse universo <3".
+
+        <br><br>
+
+             E eu espero muito que vc goste do meu presente mais uma vez, muito obrigado por tudo mb
+        eu espero que nosso relacionamento continue como está, espero que nós sejamos fortes
+        com tudo oq vier, eu quero muito dizer isso, então...
+
+        <br><br>
+
+            Garota, vc foi a primeira por quem eu tive o amor para compartilhar, a primeira
+        que ganhou meu carinho, a primeira que namorou cmg, a primeira que me apoiou,
+        a primeira que naão desistiu de mim, a primeira que me amou de verdade, como eu poderia
+        deixar vc continuar sem mim, eu te amo muito menina e nada vai mudar minha opnião.
+
+        <br><br>
+
+        Com carinho do amor da sua vida,
+        Vinícius ❤️
+
+    </div>
+
+</div>
+
+</section>
+
+    <!-- LIVRO -->
+
+    <section class="card">
+
+<h2>📖 Visitando a Biblioteca das memórias</h2>
+
+<div class="book">
+
+    <div class="page">
+        <img src="fotos/memoria1.jpg">
+        <span class="photo-date">25/10/2025</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria2.jpg">
+        <span class="photo-date">04/10/2025</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria3.jpg">
+        <span class="photo-date">29/11/2025</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria4.jpg">
+        <span class="photo-date">14/12/2025</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria5.jpg">
+        <span class="photo-date">21/01/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria6.jpg">
+        <span class="photo-date">27/02/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria7.jpg">
+        <span class="photo-date">22/02/2026
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria8.jpg">
+        <span class="photo-date">11/04/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria9.jpg">
+        <span class="photo-date">16/03/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria10.jpg">
+        <span class="photo-date">17/05/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria11.jpg">
+        <span class="photo-date">03/05/2026</span>
+    </div>
+
+    <div class="page">
+        <img src="fotos/memoria12.jpg">
+        <span class="photo-date">06/06/2026</span>
+    </div>
+
+</div>
+
+</section>
+
+    <!-- Divisão de mundos perfeitos -->
+
+    <section class="card">
+
+        <section class="card"><h2>Em mundos diferentes, mas sempre perfeitos.</h2>
+
+<button onclick="revealSecretPhotos()">
+    Revelar Fotos Secretas
+</button>
+
+<div id="secretPhotos" class="hidden">
+
+    <h3>🎮 No Roblox</h3>
+
+    <div class="book">
+        <div class="page">
+            <img src="fotos/roblox1.jpg">
+        </div>
+
+        <div class="page">
+            <img src="fotos/roblox2.jpg">
+        </div>
+    </div>
+
+    <h3>⛏️ No Minecraft</h3>
+
+    <div class="book">
+        <div class="page">
+            <img src="fotos/minecraft1.jpg">
+        </div>
+
+        <div class="page">
+            <img src="fotos/minecraft2.jpg">
+        </div>
+    </div>
+
+    <h3>❤️ Na Vida Real</h3>
+
+    <div class="book">
+        <div class="page">
+            <img src="fotos/real1.jpg">
+        </div>
+
+        <div class="page">
+            <img src="fotos/real2.jpg">
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- MÚSICA -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music/musica.mp3">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
